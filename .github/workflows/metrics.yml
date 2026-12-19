@@ -41,6 +41,7 @@ jobs:
           plugin_habits_charts: yes
           plugin_topics: yes
           plugin_topics_limit: 12
+          plugin_followup: yes
           plugin_repositories: yes
           plugin_repositories_featured: Rishi-raj-2128/Kavach,Rishi-raj-2128/Stock-Market-Practice-Website,Rishi-raj-2128/Tenovate-Powering-Multiple-Businesses-Through-One-Platform.-
           output_action: commit
