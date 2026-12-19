@@ -122,7 +122,7 @@
 
 <p align="center">
 <a href="https://github.com/Rishi-raj-2128">
-<img src="https://ghchart.rshah.org/22c55e/Rishi-raj-2128" width="100%" alt="GitHub contribution activity heatmap"/>
+<img src="https://raw.githubusercontent.com/Rishi-raj-2128/Rishi-raj-2128/output/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph"/>
 </a>
 </p>
 
