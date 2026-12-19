@@ -1,10 +1,10 @@
 <a href="https://github.com/Rishi-raj-2128">
-<img align="center" src="https://capsule-render.vercel.app/api?type=waving&color=0:01102D,100:176B87&height=190&section=header&text=RISHI%20RAJ%20GUPTA&fontSize=42&fontColor=6EB9F2&animation=fadeIn&fontAlignY=36&desc=COMPUTER%20SCIENCE%20%7C%20FULL%20STACK%20%7C%20AI%2FML&descAlignY=60&descSize=16" width="100%" alt="Profile header"/>
+<img align="center" src="https://capsule-render.vercel.app/api?type=waving&color=0:01102D,100:176B87&height=190&section=header&text=RISHI%20RAJ%20GUPTA&fontSize=42&fontColor=6EB9F2&animation=fadeIn&fontAlignY=36&desc=COMPUTER%20SCIENCE%20%7C%20FULL--STACK%20DEVELOPER%20%7C%20PROBLEM%20SOLVER&descAlignY=60&descSize=16" width="100%" alt="Profile header"/>
 </a>
 
 <p align="center">
 <a href="https://github.com/Rishi-raj-2128"><img align="left" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" alt="Coding animation"/></a>
-<a href="https://github.com/Rishi-raj-2128"><img align="center" src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=3000&pause=1000&multiline=true&width=560&height=80&center=true&vCenter=true&color=6EB9F2&lines=Rishi+Raj+Gupta;Computer+Science+%26+Engineering+Student;Full+Stack+Developer+%7C+AI%2FML+Explorer" alt="Typing introduction"/></a>
+<a href="https://github.com/Rishi-raj-2128"><img align="center" src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=3000&pause=1000&multiline=true&width=560&height=80&center=true&vCenter=true&color=6EB9F2&lines=Rishi+Raj+Gupta;Computer+Science+%26+Engineering+Student;Full--Stack+Developer+%7C+Problem+Solver" alt="Typing introduction"/></a>
 <a href="https://github.com/Rishi-raj-2128"><img align="right" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" alt="Coding animation"/></a>
 </p>
 
@@ -61,7 +61,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Currently_Focused_On-Full--Stack_Development-176B87?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Exploring-AI%20%26%20ML-6B4EFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Exploring-Software%20Engineering-6B4EFF?style=for-the-badge"/>
 </p>
 
 ---
