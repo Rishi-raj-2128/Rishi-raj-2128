@@ -4,9 +4,23 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:172554,100:0891B2&height=180&section=header&text=RISHI%20RAJ%20GUPTA&fontSize=38&fontColor=E2E8F0&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%2FML%20EXPLORER&descSize=14&descAlignY=60&animation=fadeIn" alt="Rishi Raj Gupta" />
 
-</div>
+<table>
+<tr>
+<td align="center" width="30%">
+<img src="https://avatars.githubusercontent.com/u/234876067?v=4" width="150" alt="GitHub profile avatar" />
+</td>
+<td align="left" width="70%">
 
-<div align="center">
+### Rishi Raj Gupta
+**Computer Science & Engineering Student**
+
+Building web applications · Exploring AI/ML · Learning through real projects
+
+[GitHub Profile](https://github.com/Rishi-raj-2128) · [Repositories](https://github.com/Rishi-raj-2128?tab=repositories)
+
+</td>
+</tr>
+</table>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+useful+software;Exploring+AI+and+machine+learning;Learning+by+shipping+real+projects" alt="Animated developer tagline" />
 
