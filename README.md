@@ -122,7 +122,7 @@
 
 <p align="center">
 <a href="https://github.com/Rishi-raj-2128">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rishi-raj-2128&theme=react-dark&hide_border=true&area=true&bg_color=01102d&color=6eb9f2&line=41c350&point=ffffff" width="100%" alt="Contribution activity graph"/>
+<img src="https://ghchart.rshah.org/22c55e/Rishi-raj-2128" width="100%" alt="GitHub contribution activity heatmap"/>
 </a>
 </p>
 
