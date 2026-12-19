@@ -128,18 +128,7 @@
 
 ---
 
-<details open align="center">
-<summary>📁 More Repositories</summary>
-<br/>
 
-[![Library Management System](https://github-readme-stats.vercel.app/api/pin?username=Rishi-raj-2128&repo=Libaray-Management-System&theme=algolia)](https://github.com/Rishi-raj-2128/Libaray-Management-System)
-[![ATM Simulation](https://github-readme-stats.vercel.app/api/pin?username=Rishi-raj-2128&repo=ATM-Simulation&theme=algolia)](https://github.com/Rishi-raj-2128/ATM-Simulation)
-[![Kavach](https://github-readme-stats.vercel.app/api/pin?username=Rishi-raj-2128&repo=Kavach&theme=algolia)](https://github.com/Rishi-raj-2128/Kavach)
-[![Stock Market Practice Website](https://github-readme-stats.vercel.app/api/pin?username=Rishi-raj-2128&repo=Stock-Market-Practice-Website&theme=algolia)](https://github.com/Rishi-raj-2128/Stock-Market-Practice-Website)
-
-<p>Explore all my repositories, experiments and projects in progress.</p>
-<a href="https://github.com/Rishi-raj-2128?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-01102D?style=for-the-badge&logo=github&logoColor=6EB9F2"/></a>
-</details>
 
 ---
 
@@ -149,7 +138,7 @@
 
 <p align="center">
 <a href="https://github.com/Rishi-raj-2128"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://github.com/Rishi-raj-2128?tab=repositories"><img src="https://img.shields.io/badge/Repositories-176B87?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Rishi-raj-2128?tab=repositories"><img src="https://img.shields.io/badge/View_Projects-176B87?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
 <p align="center">
@@ -157,7 +146,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Rishi-raj-2128"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=80&lines=Thanks+For+Visiting!;Take+A+Look+At+My+Repositories+⭐;Keep+Building+Your+Dreams!" alt="Animated goodbye"/></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:01102D,100:176B87&height=130&section=footer&text=Keep%20Building!&fontSize=26&fontColor=6EB9F2&animation=twinkling&fontAlignY=65" width="100%" alt="Animated goodbye footer"/>
 </p>
 
 <p align="right"><a href="#top"><img src="https://img.shields.io/badge/Back_to_Top-0b6ab3?style=flat&logo=github" alt="Back to top"/></a></p>
