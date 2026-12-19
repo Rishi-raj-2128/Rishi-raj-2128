@@ -30,7 +30,7 @@ Building web applications · Exploring AI/ML · Learning through real projects
 
 <div align="center">
 
-<img src="https://github.com/Rishi-raj-2128/Rishi-raj-2128/blob/output/github-metrics.svg?raw=true" alt="Automatically generated GitHub metrics dashboard" width="100%" />
+<img src="https://raw.githubusercontent.com/Rishi-raj-2128/Rishi-raj-2128/main/github-metrics.svg" alt="Automatically generated GitHub metrics dashboard" width="100%" />
 
 </div>
 
