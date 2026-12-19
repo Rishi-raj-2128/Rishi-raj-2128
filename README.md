@@ -40,7 +40,11 @@
 
 <a href="https://github.com/Rishi-raj-2128"><img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2" alt="Animated divider"/></a>
 
-<h3 align="center">【﻿Ｓｋｉｌｌｓ】</h3>
+<h3 align="center">【﻿Ｓｋｉｌｌｓ】 ✨</h3>
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2600&pause=700&color=22D3EE&center=true&vCenter=true&width=650&height=35&lines=Technologies+I+work+with;Building+clean+and+reliable+applications;Learning+by+building+real+projects" alt="Animated skills introduction"/>
+</p>
 
 <a href="https://github.com/Rishi-raj-2128"><img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2" alt="Animated divider"/></a>
 
@@ -58,6 +62,10 @@
 </div>
 
 <br/>
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=2200&pause=600&color=7C3AED&center=true&vCenter=true&width=500&height=28&lines=Code.+Create.+Improve.+Repeat." alt="Animated developer motto"/>
+</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Currently_Focused_On-Full--Stack_Development-176B87?style=for-the-badge"/>
