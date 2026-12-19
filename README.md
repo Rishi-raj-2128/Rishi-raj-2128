@@ -146,8 +146,6 @@ I keep experimenting, learning new tools, and turning ideas into projects.
 
 <img width="70%" src="https://streak-stats.demolab.com?user=Rishi-raj-2128&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub contribution streak" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rishi-raj-2128&bg_color=0D1117&color=C9D1D9&line=22D3EE&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
-
 </div>
 
 
@@ -156,15 +154,7 @@ I keep experimenting, learning new tools, and turning ideas into projects.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Rishi-raj-2128/Rishi-raj-2128/output/github-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
-
-</div>
-
-## 🏆 Developer milestones
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Rishi-raj-2128&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" width="100%" />
+<img src="https://github.com/Rishi-raj-2128/Rishi-raj-2128/blob/output/github-snake-dark.svg?raw=true" alt="Animated GitHub contribution snake" width="100%" />
 
 </div>
 
