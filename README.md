@@ -54,7 +54,7 @@
 
 <p align="center">
 <a href="https://github.com/Rishi-raj-2128/Rishi-raj-2128/blob/main/assets/floating-skills.svg">
-<img src="https://raw.githubusercontent.com/Rishi-raj-2128/Rishi-raj-2128/main/assets/floating-skills.svg" width="100%" alt="Floating technology badges with category labels"/>
+<img src="https://raw.githubusercontent.com/Rishi-raj-2128/Rishi-raj-2128/main/assets/floating-skills.svg?v=2" width="100%" alt="Floating technology badges with category labels"/>
 </a>
 </p>
 
