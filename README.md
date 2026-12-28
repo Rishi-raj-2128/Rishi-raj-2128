@@ -65,7 +65,8 @@
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Currently_Focused_On-Full--Stack_Development-176B87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Currently_Focused_On-Full--Stack%20%7C%20DSA-176B87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Learning-Java%20%7C%20C++%20%7C%20AI%2FML-6B4EFF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Exploring-Software%20Engineering-6B4EFF?style=for-the-badge"/>
 </p>
 
@@ -73,9 +74,16 @@
 
 <h3 align="center">【﻿Ｐｒｏｊｅｃｔｓ】</h3>
 
+<p align="center">
+  <a href="https://github.com/Rishi-raj-2128/Leetcode">
+    <img src="https://img.shields.io/badge/LeetCode_Progress-6%20Problems%20%7C%208%20Implementations-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode progress: 6 problems and 8 implementations"/>
+  </a>
+</p>
+
 <div align="center">
 
 [![Kavach](https://github-readme-stats.vercel.app/api/pin/?username=Rishi-raj-2128&repo=Kavach&theme=algolia)](https://github.com/Rishi-raj-2128/Kavach)
+[![LeetCode](https://github-readme-stats.vercel.app/api/pin/?username=Rishi-raj-2128&repo=Leetcode&theme=algolia)](https://github.com/Rishi-raj-2128/Leetcode)
 [![Stock Market Practice Website](https://github-readme-stats.vercel.app/api/pin/?username=Rishi-raj-2128&repo=Stock-Market-Practice-Website&theme=algolia)](https://github.com/Rishi-raj-2128/Stock-Market-Practice-Website)
 [![Tenovate](https://github-readme-stats.vercel.app/api/pin/?username=Rishi-raj-2128&repo=Tenovate-Powering-Multiple-Businesses-Through-One-Platform.-&theme=algolia)](https://github.com/Rishi-raj-2128/Tenovate-Powering-Multiple-Businesses-Through-One-Platform.-)
 [![Library Management System](https://github-readme-stats.vercel.app/api/pin/?username=Rishi-raj-2128&repo=Libaray-Management-System&theme=algolia)](https://github.com/Rishi-raj-2128/Libaray-Management-System)
