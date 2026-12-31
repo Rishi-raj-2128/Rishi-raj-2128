@@ -76,7 +76,7 @@
 
 <p align="center">
   <a href="https://github.com/Rishi-raj-2128/Leetcode">
-    <img src="https://img.shields.io/badge/LeetCode_Progress-7%20Problems%20%7C%209%20Implementations-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode progress: 6 problems and 8 implementations"/>
+    <img src="https://img.shields.io/badge/LeetCode_Progress-8%20Problems%20%7C%2010%20Implementations-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode progress: 8 problems and 10 implementations"/>
   </a>
 </p>
 
